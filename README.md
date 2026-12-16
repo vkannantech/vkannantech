@@ -109,7 +109,7 @@ software services and technical education since 2024, and teaches programming on
 <img src="assets/activity-graph.svg" alt="Kannan V GitHub contributions in the last 30 days" width="100%" />
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Paarvix v0.2.0-alpha](https://github.com/KannanTechOfficial/PAARVIX/releases/tag/v0.2.0-alpha) in [KannanTechOfficial/PAARVIX](https://github.com/KannanTechOfficial/PAARVIX)
+1. 🗣 Commented on [#4](https://github.com/waydroid/android_external_minigbm/pull/4#issuecomment-7760506479) in [waydroid/android_external_minigbm](https://github.com/waydroid/android_external_minigbm)
 <!--END_SECTION:activity-->
 
 </details>
