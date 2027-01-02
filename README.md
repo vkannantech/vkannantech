@@ -109,7 +109,7 @@ software services and technical education since 2024, and teaches programming on
 <img src="assets/activity-graph.svg" alt="Kannan V GitHub contributions in the last 30 days" width="100%" />
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#4](https://github.com/waydroid/android_external_minigbm/pull/4#issuecomment-7760506479) in [waydroid/android_external_minigbm](https://github.com/waydroid/android_external_minigbm)
+1. 🎉 Merged PR [#27](https://github.com/shvedes/awesome-kde/pull/27) in [shvedes/awesome-kde](https://github.com/shvedes/awesome-kde)
 <!--END_SECTION:activity-->
 
 </details>
